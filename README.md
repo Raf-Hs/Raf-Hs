@@ -1,39 +1,53 @@
 # Hi, I'm Rafael Silva
 
-**Data Engineer based in Mexico, focused on E-commerce & Retail.**
+**AI Engineer based in Mexico, specializing in Generative AI, RAG, and Intelligent Educational Systems.**
 
-I build data engineering solutions that transform raw e-commerce data into reliable, structured, and analytics-ready datasets.
+I build AI-powered applications, intelligent agents, and educational platforms that transform complex workflows into scalable software solutions.
 
-My technical focus includes Python, SQL, ETL/ELT pipelines, data modeling, data quality, and distributed data processing with Apache Spark and PySpark.
+My technical focus includes Python, LLMs, Retrieval-Augmented Generation (RAG), multi-agent systems, prompt engineering, and full-stack development.
 
 ## Current Focus
 
-- **Programming:** Python, SQL, Git, and software engineering practices.
-- **Data Engineering:** ETL/ELT, data pipelines, data modeling, and data quality.
-- **Big Data:** Apache Spark, PySpark, and distributed processing.
-- **Data Architecture:** Medallion Architecture, Data Warehousing, and Lakehouse concepts.
-- **Cloud & Infrastructure:** Microsoft Azure, Azure Databricks, Docker, and CI/CD.
-- **Advanced Topics:** Apache Kafka, event streaming, and data pipeline reliability.
+- **AI Engineering:** Python, LLMs, Generative AI, and software engineering practices.
+- **RAG Engineering:** LangChain, LlamaIndex, embeddings, vector databases, and hybrid search.
+- **Agentic AI:** LangGraph, autonomous agents, multi-agent systems, tool calling, and workflow orchestration.
+- **LLM Engineering:** OpenAI, Anthropic, Gemini, prompt engineering, fine-tuning, and model evaluation.
+- **Backend & Infrastructure:** FastAPI, Node.js, PostgreSQL, Docker, Git, and CI/CD.
+- **AI Operations:** LLMOps, LangSmith, Langfuse, guardrails, observability, and MCP.
+- **EdTech:** Educational platforms, academic intelligence, student success, and institutional knowledge systems.
 
 ## Featured Projects
 
-### 1. Olist Marketplace Data Engineering Platform
+### 1. University RAG — Institutional Knowledge Assistant
 
-Building an end-to-end data platform using e-commerce marketplace data, focusing on data ingestion, transformation, data modeling, and automated quality validation.
+Developing a Retrieval-Augmented Generation platform that connects university documentation with Large Language Models, enabling students and faculty to retrieve institutional information through natural language queries, semantic and hybrid search, and source-grounded responses.
 
-### 2. E-commerce Inventory & Demand Intelligence
+**Tech Stack:** Python, FastAPI, LangChain, Qdrant, LLMs, RAG.
 
-Developing a data platform for retail inventory and demand intelligence using distributed data processing and modern analytical architectures.
+### 2. EduFlow AI — Academic Operations & Student Success Platform
 
-### 3. Real-Time Clickstream & Event Streaming Platform
+Building an agentic AI platform that analyzes academic performance, identifies students requiring academic support, and automates institutional workflows through specialized AI agents.
 
-Implementing event-driven data pipelines using Apache Kafka and Spark Structured Streaming to process e-commerce behavioral events.
+**Tech Stack:** Python, FastAPI, LangGraph, LLMs, Multi-Agent Systems.
+
+### 3. GPT-Powered Financial Scheduler
+
+Developed AI-powered financial scheduling workflows integrating GPT to process financial information, automate decision-making tasks, and streamline financial operations across three scheduling scenarios.
+
+**Tech Stack:** GPT, n8n, API Integration, Workflow Automation.
+
+## Professional Experience
+
+**Master Hub Training — AI Engineer**
+
+Designed and developed a complete educational course management system from scratch using React, Node.js, and PostgreSQL, implementing frontend, backend, database architecture, and core academic workflows.
 
 ## Engineering Interests
 
-Data Engineering · E-commerce Data Platforms · Big Data · Distributed Systems · Cloud Data Engineering · Real-Time Data Processing
+Generative AI · LLM Engineering · RAG Systems · Agentic AI · Multi-Agent Architectures · EdTech · Intelligent Automation · AI Software Engineering
 
 ## Connect
 
-- **LinkedIn:** https://www.linkedin.com/in/rafael-hdz-silva/
-- **Portfolio:** https://www.raftel-software.com/
+- **LinkedIn:** [linkedin.com/in/rafael-hdz-silva](https://www.linkedin.com/in/rafael-hdz-silva/)
+- **Portfolio:** [raftel-software.com](https://www.raftel-software.com/)
+- **GitHub:** [github.com/Raf-Hs](https://github.com/Raf-Hs)
