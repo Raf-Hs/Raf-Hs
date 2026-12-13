@@ -30,11 +30,6 @@ Building an agentic AI platform that analyzes academic performance, identifies s
 
 **Tech Stack:** Python, FastAPI, LangGraph, LLMs, Multi-Agent Systems.
 
-### 3. GPT-Powered Financial Scheduler
-
-Developed AI-powered financial scheduling workflows integrating GPT to process financial information, automate decision-making tasks, and streamline financial operations across three scheduling scenarios.
-
-**Tech Stack:** GPT, n8n, API Integration, Workflow Automation.
 
 ## Professional Experience
 
